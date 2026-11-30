@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — Basic HTML Website</title>
+    <meta name="description" content="Contact page for getting in touch with the frontend developer.">
+    <meta name="keywords" content="Contact, Form, Frontend Developer, roadmap.sh">
+    <meta name="author" content="your name">
+
+    <!-- Open Graph / SEO Meta Tags -->
+    <meta property="og:title" content="Contact — Basic HTML Website">
+    <meta property="og:description" content="Contact page for getting in touch with the frontend developer.">
+    <meta property="og:type" content="website">
+</head>
+<body>
+
+<header>
+    <div class="header-container">
+        <span class="logo"><strong>your name</strong></span>
+        <nav aria-label="Main Navigation">
+            <a href="index.html">Home</a> /
+            <a href="projects.html">Projects</a> /
+            <a href="articles.html">Articles</a> /
+            <a href="contact.html">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<hr>
+
+<main>
+    <section class="contact-section">
+        <h1>Contact Me</h1>
+        <form action="#" method="post">
+            <fieldset>
+                <legend>Send a Message</legend>
+
+                <p>
+                    <label for="name">Name:</label><br>
+                    <input type="text" id="name" name="name" placeholder="Your name" required>
+                </p>
+
+                <p>
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" name="email" placeholder="name@example.com" required>
+                </p>
+
+                <p>
+                    <label for="message">Message:</label><br>
+                    <textarea id="message" name="message" rows="6" cols="45" placeholder="Write your message here..." required></textarea>
+                </p>
+
+                <p>
+                    <button type="submit">Submit</button>
+                </p>
+            </fieldset>
+        </form>
+    </section>
+</main>
+
+<hr>
+
+<footer>
+    <p>&copy; all rights reserved 2025</p>
+</footer>
+
+</body>
+</html>
